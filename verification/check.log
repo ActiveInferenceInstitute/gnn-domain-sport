@@ -1,0 +1,12 @@
+test_events_pinned_disjoint_and_aligned (test_core.SportCoreTests.test_events_pinned_disjoint_and_aligned) ... ok
+test_held_out_evaluation_and_action_simulator (test_core.SportCoreTests.test_held_out_evaluation_and_action_simulator) ... ok
+test_probabilities_and_temperature_fit (test_core.SportCoreTests.test_probabilities_and_temperature_fit) ... ok
+test_softmax_temperature_limits (test_core.SportCoreTests.test_softmax_temperature_limits) ... ok
+test_visibility_mask_invariance (test_core.SportCoreTests.test_visibility_mask_invariance) ... ok
+test_generate_and_verify_evidence (test_study.SportStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_visibility_and_simulator_boundary (test_study.SportStudyTests.test_protocol_declares_visibility_and_simulator_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.076s
+
+OK

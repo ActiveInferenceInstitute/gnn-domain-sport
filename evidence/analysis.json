@@ -1,0 +1,129 @@
+{
+  "action_simulator_summaries": {
+    "carry": {
+      "mean_expected_value": -0.155455954,
+      "mean_progress_units": 2.5,
+      "mean_retention_probability": 0.747099433
+    },
+    "delay": {
+      "mean_expected_value": -1.99397656,
+      "mean_progress_units": -1.0,
+      "mean_retention_probability": 0.858003349
+    },
+    "model_pass": {
+      "mean_expected_value": -3.029589678,
+      "mean_progress_units": -1.801208999,
+      "mean_retention_probability": 0.81414388
+    }
+  },
+  "alignment_summary": {
+    "all_events_valid": true,
+    "clocks_monotonic_within_match": true,
+    "development_matches": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "events": 60,
+    "held_out_matches": [
+      4,
+      5
+    ],
+    "matches": 6,
+    "matches_disjoint": true,
+    "pass_event_alignment_checked": true,
+    "tamper_checks": {
+      "rejects_nonpositive_clock": true,
+      "rejects_nonvisible_receiver": true
+    }
+  },
+  "gate_checks": {
+    "action_simulator_actions": [
+      "model_pass",
+      "carry",
+      "delay"
+    ],
+    "action_simulator_evaluated": true,
+    "alignment_checked_at_pass_events": true,
+    "clocks_monotonic_within_match": true,
+    "development_matches": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "events": 60,
+    "held_out_evaluations_complete": true,
+    "held_out_matches": [
+      4,
+      5
+    ],
+    "hidden_entities_not_predictors_input": true,
+    "matches": 6,
+    "matches_disjoint": true,
+    "pilot_gate_satisfied": true,
+    "shared_visibility_masks": true,
+    "tamper_checks": {
+      "rejects_nonpositive_clock": true,
+      "rejects_nonvisible_receiver": true
+    },
+    "temperature_fits": {
+      "geometry_only": 0.5,
+      "nearest_player": 12.0,
+      "trajectory_based": 0.5
+    },
+    "trajectory_based_best_log_loss": true
+  },
+  "held_out_summaries": {
+    "geometry_only": {
+      "accuracy": 0.25,
+      "ece_top1": 0.088500098,
+      "mean_brier": 0.76666545,
+      "mean_log_loss": 1.435293527,
+      "mean_top1_confidence": 0.338500098,
+      "n_events": 20,
+      "policy": "geometry_only",
+      "temperature": 0.5
+    },
+    "nearest_player": {
+      "accuracy": 0.05,
+      "ece_top1": 0.205662209,
+      "mean_brier": 0.753452038,
+      "mean_log_loss": 1.393216612,
+      "mean_top1_confidence": 0.255662209,
+      "n_events": 20,
+      "policy": "nearest_player",
+      "temperature": 12.0
+    },
+    "trajectory_based": {
+      "accuracy": 0.45,
+      "ece_top1": 0.028459757,
+      "mean_brier": 0.675610821,
+      "mean_log_loss": 1.215015298,
+      "mean_top1_confidence": 0.459100526,
+      "n_events": 20,
+      "policy": "trajectory_based",
+      "temperature": 0.5
+    }
+  },
+  "schema": "sport-pilot-analysis/v1",
+  "temperature_fits": {
+    "geometry_only": {
+      "development_log_loss": 1.339951943,
+      "policy": "geometry_only",
+      "temperature": 0.5
+    },
+    "nearest_player": {
+      "development_log_loss": 1.38976149,
+      "policy": "nearest_player",
+      "temperature": 12.0
+    },
+    "trajectory_based": {
+      "development_log_loss": 1.168537979,
+      "policy": "trajectory_based",
+      "temperature": 0.5
+    }
+  },
+  "unit_of_analysis": "synthetic pass event snapshot with shared visibility mask (6 matches x 10 events = 60 events; 4 development / 2 held-out matches)"
+}
