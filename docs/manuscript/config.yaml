@@ -1,0 +1,33 @@
+paper:
+  title: "Team sport and collective anticipation: can local views explain a team’s next pass?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Can local views explain a team’s next pass?. Gate passes: 6 matches / 60 events; match split disjoint with alignment Held-out next-receiver prediction (20 events): nearest_player (T=12.0): log loss 1.3932, accuracy 0.050, Brier. Scope: Release a synchronized field replay showing what each simulated player could see. Use sample data for the prototype. Tracking coordinates do not reveal gaze or establish a player’s mental state."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false

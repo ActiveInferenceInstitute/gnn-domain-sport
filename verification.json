@@ -1,0 +1,113 @@
+{
+  "analysis": {
+    "file": "evidence/analysis.json",
+    "sha256": "6ba4b64258dc2aa89918af989150d3fa5fdf280aa55e667e9353770a94235216"
+  },
+  "code_files_sha256": {
+    "run.sh": "a588fc1fde019833f0351c86afa0270be48ae80f548d52322acc9886dab0420a",
+    "sport_study/__init__.py": "f83b8199a44a2fd371dc63d831a68896b3e3423e8f8465b7f6e561745a695049",
+    "sport_study/core.py": "916629e19ee4e83fd850b0ae934077df348556df25145f429dbf8aad6b64d502",
+    "sport_study/study.py": "f8c646dbfd646faecadff7758ee2aa225677b4114b2dde105ab593265c54f4f5",
+    "tests/test_core.py": "872f95bba06216117a1ed7701d86c80dd4406dd7c33bcce38b751698a959428b",
+    "tests/test_study.py": "c317b0d482c011ed92a4a66ca9527417934899cd93a7c8c2cab002975ce794a1"
+  },
+  "deferred_rank": 29,
+  "evidence": {
+    "files_sha256": {
+      "analysis.json": "6ba4b64258dc2aa89918af989150d3fa5fdf280aa55e667e9353770a94235216",
+      "evaluation-results.json": "0c4ce41f53c29daa0c402f9205ff10e4dfba1e44faea28a59c159db6ec570642",
+      "match-data.json": "b76eb9e20f01aed20f973b360ddfb7b133ffc2e9258921d4a5a31b3ff31e2588",
+      "protocol.json": "94f875427e4ef44bdd71a75a827c4d704984cd20262d43c55021417f7526e608",
+      "report.md": "e272497e9e63aaf6ded925d99b879643cb93f97e70df638b072a5a2d7a796401"
+    },
+    "manifest": "evidence/manifest.json",
+    "manifest_sha256": "5f6093070cf2fe6dea373804ae6337145827d023e3d75fa327e7eec7d5c1bc22",
+    "replay": {
+      "command": "PYTHON=python3.13 sh run.sh verify",
+      "evidence_files_checked": 5,
+      "log": "verification/replay.log",
+      "log_sha256": "7da746c2360172c71e46bff8a2e0c21a2279e19837a2eca03ac80237a5597e51",
+      "ok": true,
+      "replayed_files": 5
+    },
+    "study_run_log": "verification/study.log",
+    "study_run_log_sha256": "e4297c09a869654671fadcbb0c5a8659b5d0b286783b52d6e50ced7c8fbf759d"
+  },
+  "gate_checks": {
+    "action_simulator_actions": [
+      "model_pass",
+      "carry",
+      "delay"
+    ],
+    "action_simulator_evaluated": true,
+    "alignment_checked_at_pass_events": true,
+    "clocks_monotonic_within_match": true,
+    "development_matches": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "events": 60,
+    "held_out_evaluations_complete": true,
+    "held_out_matches": [
+      4,
+      5
+    ],
+    "hidden_entities_not_predictors_input": true,
+    "matches": 6,
+    "matches_disjoint": true,
+    "pilot_gate_satisfied": true,
+    "shared_visibility_masks": true,
+    "tamper_checks": {
+      "rejects_nonpositive_clock": true,
+      "rejects_nonvisible_receiver": true
+    },
+    "temperature_fits": {
+      "geometry_only": 0.5,
+      "nearest_player": 12.0,
+      "trajectory_based": 0.5
+    },
+    "trajectory_based_best_log_loss": true
+  },
+  "id": "29",
+  "name": "gnn-deferred-29-sport",
+  "protocol": {
+    "file": "evidence/protocol.json",
+    "sha256": "94f875427e4ef44bdd71a75a827c4d704984cd20262d43c55021417f7526e608"
+  },
+  "python": "3.13.18",
+  "release": {
+    "merged": false,
+    "public_release": false,
+    "remote_actions": "none",
+    "state": "local exploratory candidate, unreleased",
+    "uploaded": false
+  },
+  "schema": "gnn-deferred-study-verification/v1",
+  "stage": "exploratory-local-pilot",
+  "study_metadata": {
+    "date": "2026-12-22",
+    "release_boundary": "Local exploratory synthetic pass-event pilot only. No remote writes, publication, merge or deposit. No real-player tracking, gaze or mental-state claim; action effects come from a separately labeled simulator only.",
+    "study": "Deferred Study 29: Team sport and collective anticipation"
+  },
+  "test_runs": {
+    "Python 3.13.18": {
+      "command": "PYTHON=python3.13 sh run.sh check",
+      "log": "verification/check.log",
+      "log_sha256": "109fbe302ccad877e161066c837ce2d1f3fa86e2355a7528275d9b95ee065b0a",
+      "skipped": 0,
+      "status": "pass",
+      "test_index": "verification/test-index.csv",
+      "test_index_sha256": "cebeacb432649dd13c14d17eac59acbef3e0fe75dabb10633c235899fe8c9105",
+      "tests": 7
+    }
+  },
+  "verification_logs_sha256": {
+    "verification/check.log": "109fbe302ccad877e161066c837ce2d1f3fa86e2355a7528275d9b95ee065b0a",
+    "verification/replay.log": "7da746c2360172c71e46bff8a2e0c21a2279e19837a2eca03ac80237a5597e51",
+    "verification/study.log": "e4297c09a869654671fadcbb0c5a8659b5d0b286783b52d6e50ced7c8fbf759d",
+    "verification/test-index.csv": "cebeacb432649dd13c14d17eac59acbef3e0fe75dabb10633c235899fe8c9105"
+  },
+  "verified_utc": "2026-12-23T03:27:50+00:00"
+}

@@ -1,0 +1,99 @@
+{
+  "title": "Team sport and collective anticipation: can local views explain a team’s next pass?",
+  "question": "Can local views explain a team’s next pass?",
+  "slug": "sport",
+  "category": "Joint action",
+  "headlines": [
+    "Gate passes: 6 matches / 60 events; match split disjoint with alignment",
+    "Held-out next-receiver prediction (20 events):",
+    "nearest_player (T=12.0): log loss 1.3932, accuracy 0.050, Brier"
+  ],
+  "design": {
+    "data": "Pinned synthetic pass-event fixture: 6 matches (4 development, 2 held-out), Ground-truth next receiver sampled from a softmax (temperature 0.55) over",
+    "mechanism": "Estimate intended runs, open passing lanes and team intent from short movement histories under synthetic viewing masks. Pass, carry or delay. Trade possession retention against progress.",
+    "comparison": "Compare nearest-player, geometry-only and trajectory-based predictors at matched visibility. Score next-receiver log loss and calibration on held-out matches. Evaluate alternative actions only in a simulator.",
+    "gate": "Proceed once the alignment is checked at pass events and matches stay disjoint while predictors share visibility. Defer judgments about unobserved intent or action effects without a separately validated source."
+  },
+  "gate_lines": [
+    "action_simulator_evaluated: True",
+    "alignment_checked_at_pass_events: True",
+    "clocks_monotonic_within_match: True",
+    "events: 60",
+    "held_out_evaluations_complete: True",
+    "hidden_entities_not_predictors_input: True",
+    "matches: 6"
+  ],
+  "footer": "Release a synchronized field replay showing what each simulated player could see. Use sample data for the prototype. Tracking coordinates do not reveal gaze or establish a player’s mental state.",
+  "alt": "Graphical abstract. Can local views explain a team’s next pass?. Gate passes: 6 matches / 60 events; match split disjoint with alignment Held-out next-receiver prediction (20 events): nearest_player (T=12.0): log loss 1.3932, accuracy 0.050, Brier. Scope: Release a synchronized field replay showing what each simulated player could see. Use sample data for the prototype. Tracking coordinates do not reveal gaze or establish a player’s mental state.",
+  "primary": {
+    "heading": "Held-out next-receiver prediction (20 events from 2 held-out matches)",
+    "header": [
+      "Predictor",
+      "Fitted temperature",
+      "Log loss",
+      "Accuracy",
+      "Multiclass Brier",
+      "Top-1 confidence",
+      "Top-1 ECE"
+    ],
+    "rows": [
+      [
+        "nearest_player",
+        "12.0",
+        "1.3932",
+        "0.050",
+        "0.7535",
+        "0.256",
+        "0.206"
+      ],
+      [
+        "geometry_only",
+        "0.5",
+        "1.4353",
+        "0.250",
+        "0.7667",
+        "0.339",
+        "0.089"
+      ],
+      [
+        "trajectory_based",
+        "0.5",
+        "1.2150",
+        "0.450",
+        "0.6756",
+        "0.459",
+        "0.028"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Alternative-action simulator (held-out events; simulator only)",
+    "header": [
+      "Action",
+      "Mean retention probability",
+      "Mean progress units",
+      "Mean expected value"
+    ],
+    "rows": [
+      [
+        "model_pass",
+        "0.814",
+        "-1.80",
+        "-3.030"
+      ],
+      [
+        "carry",
+        "0.747",
+        "2.50",
+        "-0.155"
+      ],
+      [
+        "delay",
+        "0.858",
+        "-1.00",
+        "-1.994"
+      ]
+    ]
+  },
+  "short": "sport"
+}

@@ -1,0 +1,44 @@
+{
+  "action_simulator": {
+    "actions": [
+      "model_pass",
+      "carry",
+      "delay"
+    ],
+    "boundary": "simulator-only action effects; no unobserved intent or real action effect claim",
+    "description": "deterministic simulator comparing model_pass (trajectory top teammate), carry and delay by retention probability, progress and expected value = retention*progress - (1-retention)*8"
+  },
+  "date": "2026-12-22",
+  "gate_checks": "pass-event alignment checked on disjoint development/held-out matches, predictors share identical visibility masks and ignore hidden entities, held-out next-receiver log loss and calibration scored, action comparison evaluated only in simulator; deterministic replay.",
+  "limitations": [
+    "Synthetic 6-match, 60-event pass snapshot fixture; no Metrica sample tracking/event files or real match data were downloaded.",
+    "Visibility mask hides entities beyond 16 units; no field-of-view cone, occlusion or player gaze; synthetic players have no mental states.",
+    "Three simple scoring predictors and fixed feature weights; temperature only fit on development matches.",
+    "Alternative actions are evaluated only in a deterministic simulator; real action effects remain deferred."
+  ],
+  "pinned_events": {
+    "development_matches": 4,
+    "events_per_match": 10,
+    "events_total": 60,
+    "held_out_matches": 2,
+    "lead_time_seconds": 1.5,
+    "mask_rule": "carrier sees only teammates and opponents within visibility_radius; hidden entities are stored separately as hidden_entities and never read by predictors",
+    "matches": 6,
+    "metrica_note": "No Metrica tracking/event files were downloaded; this is a disclosed synthetic pass-event and visibility-mask fixture with match/possession/clock alignment.",
+    "next_receiver_rule": "sampled from softmax over visible teammates with utility = 0.45*openness/20 + 0.35*lane/20 + 0.5*trajectory_lead at temperature 0.55",
+    "seed_base": 29000,
+    "true_temperature": 0.55,
+    "visibility_radius": 16.0
+  },
+  "predictors": {
+    "geometry_only": "score = 0.6*min(openness,20)/20 + 0.4*min(lane_clearance,20)/20",
+    "metrics": "held-out next-receiver log loss, top-1 accuracy, multiclass Brier and top-1 ECE (5 bins)",
+    "nearest_player": "score = -distance(carrier, teammate)/10",
+    "shared_visibility": "all three predictors read the same carrier, visible_teammates and visible_opponents; hidden_entities are not accessed",
+    "temperature_fit": "softmax temperature fit per predictor on development matches by deterministic grid [0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0] minimizing development log loss",
+    "trajectory_based": "score = 0.35*min(openness,20)/20 + 0.3*min(lane_clearance,20)/20 + 0.55*trajectory_lead"
+  },
+  "release_boundary": "Local exploratory synthetic pass-event pilot only. No remote writes, publication, merge or deposit. No real-player tracking, gaze or mental-state claim; action effects come from a separately labeled simulator only.",
+  "schema": "sport-pilot-protocol/v1",
+  "study": "Deferred Study 29: Team sport and collective anticipation"
+}

@@ -1,0 +1,1926 @@
+{
+  "action_simulator": {
+    "rows": [
+      {
+        "carry": {
+          "expected_value": -0.197914803,
+          "progress_units": 2.5,
+          "retention_probability": 0.743055733
+        },
+        "delay": {
+          "expected_value": -1.94136256,
+          "progress_units": -1.0,
+          "retention_probability": 0.865519634
+        },
+        "event_id": 400,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": -5.389481601,
+          "progress_units": 1.976959775,
+          "receiver": "T4",
+          "retention_probability": 0.261654698
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 2.130914396,
+          "progress_units": 2.5,
+          "retention_probability": 0.96484899
+        },
+        "delay": {
+          "expected_value": -1.112742892,
+          "progress_units": -1.0,
+          "retention_probability": 0.983893873
+        },
+        "event_id": 401,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": -7.031534296,
+          "progress_units": -6.946118935,
+          "receiver": "T2",
+          "retention_probability": 0.918951612
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -0.744181191,
+          "progress_units": 2.5,
+          "retention_probability": 0.691030363
+        },
+        "delay": {
+          "expected_value": -2.171045462,
+          "progress_units": -1.0,
+          "retention_probability": 0.832707791
+        },
+        "event_id": 402,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": -8.669505397,
+          "progress_units": -8.897510086,
+          "receiver": "T2",
+          "retention_probability": 0.745958634
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -0.043107421,
+          "progress_units": 2.5,
+          "retention_probability": 0.757799293
+        },
+        "delay": {
+          "expected_value": -1.879033856,
+          "progress_units": -1.0,
+          "retention_probability": 0.874423735
+        },
+        "event_id": 403,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": 7.836590051,
+          "progress_units": 9.017784255,
+          "receiver": "T4",
+          "retention_probability": 0.930590599
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -2.850044286,
+          "progress_units": 2.5,
+          "retention_probability": 0.490471973
+        },
+        "delay": {
+          "expected_value": -3.227662683,
+          "progress_units": -1.0,
+          "retention_probability": 0.681762474
+        },
+        "event_id": 404,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": -8.97479861,
+          "progress_units": -8.982523117,
+          "receiver": "T4",
+          "retention_probability": 0.992138092
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 1.456060651,
+          "progress_units": 2.5,
+          "retention_probability": 0.900577205
+        },
+        "delay": {
+          "expected_value": -1.330827341,
+          "progress_units": -1.0,
+          "retention_probability": 0.952738951
+        },
+        "event_id": 405,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": -7.532730431,
+          "progress_units": -7.531473142,
+          "receiver": "T1",
+          "retention_probability": 0.997316505
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -2.238281034,
+          "progress_units": 2.5,
+          "retention_probability": 0.54873514
+        },
+        "delay": {
+          "expected_value": -2.888704924,
+          "progress_units": -1.0,
+          "retention_probability": 0.730185011
+        },
+        "event_id": 406,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": 6.969220788,
+          "progress_units": 8.290792088,
+          "receiver": "T3",
+          "retention_probability": 0.918876179
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 1.653128582,
+          "progress_units": 2.5,
+          "retention_probability": 0.919345579
+        },
+        "delay": {
+          "expected_value": -1.265473317,
+          "progress_units": -1.0,
+          "retention_probability": 0.96207524
+        },
+        "event_id": 407,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": -6.444978021,
+          "progress_units": -6.439437539,
+          "receiver": "T1",
+          "retention_probability": 0.996449689
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 0.065898981,
+          "progress_units": 2.5,
+          "retention_probability": 0.768180855
+        },
+        "delay": {
+          "expected_value": -1.835841671,
+          "progress_units": -1.0,
+          "retention_probability": 0.880594047
+        },
+        "event_id": 408,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": -0.092371188,
+          "progress_units": 9.087325072,
+          "receiver": "T2",
+          "retention_probability": 0.462777455
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -0.809081403,
+          "progress_units": 2.5,
+          "retention_probability": 0.68484939
+        },
+        "delay": {
+          "expected_value": -2.199391685,
+          "progress_units": -1.0,
+          "retention_probability": 0.828658331
+        },
+        "event_id": 409,
+        "match_id": 4,
+        "model_pass": {
+          "expected_value": -6.313107489,
+          "progress_units": -5.074423092,
+          "receiver": "T2",
+          "retention_probability": 0.576601663
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 1.973415615,
+          "progress_units": 2.5,
+          "retention_probability": 0.949849106
+        },
+        "delay": {
+          "expected_value": -1.162219708,
+          "progress_units": -1.0,
+          "retention_probability": 0.976825756
+        },
+        "event_id": 500,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": -7.114559845,
+          "progress_units": -7.107215654,
+          "receiver": "T3",
+          "retention_probability": 0.991773835
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -2.065049512,
+          "progress_units": 2.5,
+          "retention_probability": 0.56523338
+        },
+        "delay": {
+          "expected_value": -2.797918368,
+          "progress_units": -1.0,
+          "retention_probability": 0.743154519
+        },
+        "event_id": 501,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": -1.929799133,
+          "progress_units": -1.238436011,
+          "receiver": "T4",
+          "retention_probability": 0.897751005
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 1.458996933,
+          "progress_units": 2.5,
+          "retention_probability": 0.900856851
+        },
+        "delay": {
+          "expected_value": -1.329843089,
+          "progress_units": -1.0,
+          "retention_probability": 0.952879559
+        },
+        "event_id": 502,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": -13.720529888,
+          "progress_units": -15.463210391,
+          "receiver": "T3",
+          "retention_probability": 0.766497203
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -3.150474647,
+          "progress_units": 2.5,
+          "retention_probability": 0.461859557
+        },
+        "delay": {
+          "expected_value": -3.405438217,
+          "progress_units": -1.0,
+          "retention_probability": 0.656365969
+        },
+        "event_id": 503,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": 8.002331765,
+          "progress_units": 8.830343474,
+          "receiver": "T4",
+          "retention_probability": 0.950802447
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -1.764129689,
+          "progress_units": 2.5,
+          "retention_probability": 0.593892411
+        },
+        "delay": {
+          "expected_value": -2.64526462,
+          "progress_units": -1.0,
+          "retention_probability": 0.764962197
+        },
+        "event_id": 504,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": 1.565107366,
+          "progress_units": 2.298041685,
+          "receiver": "T4",
+          "retention_probability": 0.928827796
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -0.668580946,
+          "progress_units": 2.5,
+          "retention_probability": 0.698230386
+        },
+        "delay": {
+          "expected_value": -2.138317621,
+          "progress_units": -1.0,
+          "retention_probability": 0.837383197
+        },
+        "event_id": 505,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": -11.631829247,
+          "progress_units": -11.840377606,
+          "receiver": "T4",
+          "retention_probability": 0.945695871
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 2.389901926,
+          "progress_units": 2.5,
+          "retention_probability": 0.989514469
+        },
+        "delay": {
+          "expected_value": -1.033171705,
+          "progress_units": -1.0,
+          "retention_probability": 0.995261185
+        },
+        "event_id": 506,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": 6.970917976,
+          "progress_units": 7.015906865,
+          "receiver": "T1",
+          "retention_probability": 0.997003918
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 1.093601795,
+          "progress_units": 2.5,
+          "retention_probability": 0.866057314
+        },
+        "delay": {
+          "expected_value": -1.454838435,
+          "progress_units": -1.0,
+          "retention_probability": 0.935023081
+        },
+        "event_id": 507,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": 2.404851842,
+          "progress_units": 3.70787556,
+          "receiver": "T1",
+          "retention_probability": 0.888705367
+        }
+      },
+      {
+        "carry": {
+          "expected_value": 0.068097554,
+          "progress_units": 2.5,
+          "retention_probability": 0.768390243
+        },
+        "delay": {
+          "expected_value": -1.834976343,
+          "progress_units": -1.0,
+          "retention_probability": 0.880717665
+        },
+        "event_id": 508,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": -1.97451918,
+          "progress_units": -1.667836684,
+          "receiver": "T4",
+          "retention_probability": 0.951567501
+        }
+      },
+      {
+        "carry": {
+          "expected_value": -0.868290585,
+          "progress_units": 2.5,
+          "retention_probability": 0.67921042
+        },
+        "delay": {
+          "expected_value": -2.225456696,
+          "progress_units": -1.0,
+          "retention_probability": 0.824934758
+        },
+        "event_id": 509,
+        "match_id": 5,
+        "model_pass": {
+          "expected_value": -7.521069019,
+          "progress_units": -5.060646505,
+          "receiver": "T2",
+          "retention_probability": 0.162937524
+        }
+      }
+    ],
+    "simulator_note": "action outcomes are a deterministic simulator only; no real tracking data",
+    "summaries": {
+      "carry": {
+        "mean_expected_value": -0.155455954,
+        "mean_progress_units": 2.5,
+        "mean_retention_probability": 0.747099433
+      },
+      "delay": {
+        "mean_expected_value": -1.99397656,
+        "mean_progress_units": -1.0,
+        "mean_retention_probability": 0.858003349
+      },
+      "model_pass": {
+        "mean_expected_value": -3.029589678,
+        "mean_progress_units": -1.801208999,
+        "mean_retention_probability": 0.81414388
+      }
+    }
+  },
+  "held_out_evaluations": {
+    "geometry_only": {
+      "rows": [
+        {
+          "actual_receiver": "T2",
+          "brier": 0.758223237911,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 400,
+          "log_loss": 1.402004880799,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P0",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.264029556651,
+            0.246103061696,
+            0.254044446514,
+            0.235822935139
+          ],
+          "top1_confidence": 0.264029556651
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.777381389212,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 401,
+          "log_loss": 1.382621778573,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P1",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.291576146655,
+            0.250919833685,
+            0.344053094702,
+            0.113450924958
+          ],
+          "top1_confidence": 0.344053094702
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.811804711271,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 402,
+          "log_loss": 1.476065401525,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P2",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.297469026184,
+            0.228535115635,
+            0.325943938383,
+            0.148051919798
+          ],
+          "top1_confidence": 0.325943938383
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.881635062616,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 403,
+          "log_loss": 1.609390488569,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P3",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.199282776995,
+            0.1966434065,
+            0.200009484998,
+            0.404064331508
+          ],
+          "top1_confidence": 0.404064331508
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.695447835707,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 404,
+          "log_loss": 1.23661933011,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P4",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.148651297947,
+            0.201701950336,
+            0.290364185992,
+            0.359282565725
+          ],
+          "top1_confidence": 0.359282565725
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.644402191416,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 405,
+          "log_loss": 1.170426760123,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P5",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.31023451729,
+            0.203152747248,
+            0.31023451729,
+            0.176378218172
+          ],
+          "top1_confidence": 0.31023451729
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.570633827193,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 406,
+          "log_loss": 1.036153608143,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P6",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.175999406112,
+            0.152952424779,
+            0.316231343951,
+            0.354816825158
+          ],
+          "top1_confidence": 0.354816825158
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 0.427157834103,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 407,
+          "log_loss": 0.830115095046,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P7",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.435999102097,
+            0.209809549082,
+            0.143073486124,
+            0.211117862697
+          ],
+          "top1_confidence": 0.435999102097
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.689306134652,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 408,
+          "log_loss": 1.269066022276,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P8",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.237474549355,
+            0.281094034782,
+            0.250667646068,
+            0.230763769795
+          ],
+          "top1_confidence": 0.281094034782
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 0.874054428895,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 409,
+          "log_loss": 1.653461161205,
+          "match_id": 4,
+          "policy": "geometry_only",
+          "possession_id": "M4-P9",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.191386341946,
+            0.256804035393,
+            0.307552390055,
+            0.244257232607
+          ],
+          "top1_confidence": 0.307552390055
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 0.764764969967,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 500,
+          "log_loss": 1.413143360755,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P0",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.243377057631,
+            0.254498261276,
+            0.278013503553,
+            0.224111177539
+          ],
+          "top1_confidence": 0.278013503553
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.636020311483,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 501,
+          "log_loss": 1.166445609554,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P1",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.211588201862,
+            0.27996854334,
+            0.196971185377,
+            0.311472069421
+          ],
+          "top1_confidence": 0.311472069421
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.946743132334,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 502,
+          "log_loss": 1.760402907666,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P2",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.168994355975,
+            0.241767563697,
+            0.171975559591,
+            0.417262520738
+          ],
+          "top1_confidence": 0.417262520738
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.898351866054,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 503,
+          "log_loss": 1.680233386036,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P3",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.17946228094,
+            0.27851821823,
+            0.186330484031,
+            0.355689016799
+          ],
+          "top1_confidence": 0.355689016799
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.530637473502,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 504,
+          "log_loss": 0.993964964326,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P4",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.234113386923,
+            0.178637528457,
+            0.21714276501,
+            0.370106319609
+          ],
+          "top1_confidence": 0.370106319609
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.827378730227,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 505,
+          "log_loss": 1.543454764559,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P5",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.240237063617,
+            0.240034876444,
+            0.213641743085,
+            0.306086316853
+          ],
+          "top1_confidence": 0.306086316853
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 1.12806511065,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 506,
+          "log_loss": 2.430782141906,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P6",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.324942735767,
+            0.197789570228,
+            0.087968002207,
+            0.389299691797
+          ],
+          "top1_confidence": 0.389299691797
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.875001654118,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 507,
+          "log_loss": 1.652855585085,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P7",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.310949943752,
+            0.227961391887,
+            0.191502276044,
+            0.269586388317
+          ],
+          "top1_confidence": 0.310949943752
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.667290498234,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 508,
+          "log_loss": 1.215417799946,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P8",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.303625792403,
+            0.213955549612,
+            0.185832583226,
+            0.296586074759
+          ],
+          "top1_confidence": 0.303625792403
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.92900860963,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 509,
+          "log_loss": 1.78324549244,
+          "match_id": 5,
+          "policy": "geometry_only",
+          "possession_id": "M5-P9",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.340426419972,
+            0.168091720628,
+            0.234124823044,
+            0.257357036356
+          ],
+          "top1_confidence": 0.340426419972
+        }
+      ],
+      "summary": {
+        "accuracy": 0.25,
+        "ece_top1": 0.088500098,
+        "mean_brier": 0.76666545,
+        "mean_log_loss": 1.435293527,
+        "mean_top1_confidence": 0.338500098,
+        "n_events": 20,
+        "policy": "geometry_only",
+        "temperature": 0.5
+      }
+    },
+    "nearest_player": {
+      "rows": [
+        {
+          "actual_receiver": "T2",
+          "brier": 0.741773771417,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 400,
+          "log_loss": 1.369735486805,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P0",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.245837066821,
+            0.254174183087,
+            0.243384393561,
+            0.256604356531
+          ],
+          "top1_confidence": 0.256604356531
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.750247331703,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 401,
+          "log_loss": 1.386654030117,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P1",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.25646399116,
+            0.249910098919,
+            0.248459734334,
+            0.245166175587
+          ],
+          "top1_confidence": 0.25646399116
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.762999453102,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 402,
+          "log_loss": 1.412351735384,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P2",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.256527114282,
+            0.243569797363,
+            0.255199991864,
+            0.24470309649
+          ],
+          "top1_confidence": 0.256527114282
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.752986196526,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 403,
+          "log_loss": 1.392116001323,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P3",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.254154343333,
+            0.243134126843,
+            0.248548818177,
+            0.254162711647
+          ],
+          "top1_confidence": 0.254162711647
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.750692604839,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 404,
+          "log_loss": 1.387345345185,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P4",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.260250107415,
+            0.247494232806,
+            0.249737392006,
+            0.242518267773
+          ],
+          "top1_confidence": 0.260250107415
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.763943400094,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 405,
+          "log_loss": 1.414162215549,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P5",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.249031839562,
+            0.246078340586,
+            0.243129218027,
+            0.261760601825
+          ],
+          "top1_confidence": 0.261760601825
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.770800904757,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 406,
+          "log_loss": 1.428477090536,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P6",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.25222837952,
+            0.252669073636,
+            0.255428901128,
+            0.239673645716
+          ],
+          "top1_confidence": 0.255428901128
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 0.760064505911,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 407,
+          "log_loss": 1.406420703781,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P7",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.245018710055,
+            0.256633997535,
+            0.245190109614,
+            0.253157182796
+          ],
+          "top1_confidence": 0.256633997535
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.737418647129,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 408,
+          "log_loss": 1.361023383633,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P8",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.243718858759,
+            0.256398248871,
+            0.241733288925,
+            0.258149603444
+          ],
+          "top1_confidence": 0.258149603444
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 0.743755415785,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 409,
+          "log_loss": 1.373786769155,
+          "match_id": 4,
+          "policy": "nearest_player",
+          "possession_id": "M4-P9",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.253146534758,
+            0.253800318872,
+            0.246446549352,
+            0.246606597019
+          ],
+          "top1_confidence": 0.253800318872
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 0.744458703825,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 500,
+          "log_loss": 1.375165663515,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P0",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.252797712978,
+            0.244372962526,
+            0.249108529793,
+            0.253720794703
+          ],
+          "top1_confidence": 0.253720794703
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.749297789849,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 501,
+          "log_loss": 1.384722375472,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P1",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.254701397199,
+            0.252410720809,
+            0.242494576526,
+            0.250393305466
+          ],
+          "top1_confidence": 0.254701397199
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.748525406929,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 502,
+          "log_loss": 1.38333478389,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P2",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.24808089507,
+            0.251698443017,
+            0.250740990276,
+            0.249479671637
+          ],
+          "top1_confidence": 0.251698443017
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.757041084412,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 503,
+          "log_loss": 1.400440750223,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P3",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.252035916089,
+            0.250494067386,
+            0.246488300223,
+            0.250981716302
+          ],
+          "top1_confidence": 0.252035916089
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.768769995694,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 504,
+          "log_loss": 1.424165298774,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P4",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.24625868123,
+            0.257812891599,
+            0.255219127445,
+            0.240709299725
+          ],
+          "top1_confidence": 0.257812891599
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.755491138362,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 505,
+          "log_loss": 1.397269072655,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P5",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.251981273626,
+            0.25370036573,
+            0.247271322727,
+            0.247047037918
+          ],
+          "top1_confidence": 0.25370036573
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.770869207426,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 506,
+          "log_loss": 1.428609476639,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P6",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.251522108031,
+            0.255901269635,
+            0.239641918356,
+            0.252934703978
+          ],
+          "top1_confidence": 0.255901269635
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.739610996584,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 507,
+          "log_loss": 1.365614158659,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P7",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.245832103823,
+            0.246870226985,
+            0.255223879888,
+            0.252073789304
+          ],
+          "top1_confidence": 0.255223879888
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.749826082923,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 508,
+          "log_loss": 1.385810616324,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P8",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.243227563169,
+            0.253247430603,
+            0.253404040773,
+            0.250120965455
+          ],
+          "top1_confidence": 0.253404040773
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.750468123693,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 509,
+          "log_loss": 1.387127283687,
+          "match_id": 5,
+          "policy": "nearest_player",
+          "possession_id": "M5-P9",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.249850380211,
+            0.249791856054,
+            0.245094292695,
+            0.255263471039
+          ],
+          "top1_confidence": 0.255263471039
+        }
+      ],
+      "summary": {
+        "accuracy": 0.05,
+        "ece_top1": 0.205662209,
+        "mean_brier": 0.753452038,
+        "mean_log_loss": 1.393216612,
+        "mean_top1_confidence": 0.255662209,
+        "n_events": 20,
+        "policy": "nearest_player",
+        "temperature": 12.0
+      }
+    },
+    "trajectory_based": {
+      "rows": [
+        {
+          "actual_receiver": "T2",
+          "brier": 0.621807975228,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 400,
+          "log_loss": 1.076322310906,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P0",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.167271079461,
+            0.340846751806,
+            0.107428769678,
+            0.384453399055
+          ],
+          "top1_confidence": 0.384453399055
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.489261159689,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 401,
+          "log_loss": 0.92315575247,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P1",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.144110451,
+            0.397263395931,
+            0.23337199126,
+            0.225254161809
+          ],
+          "top1_confidence": 0.397263395931
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.456602279094,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 402,
+          "log_loss": 0.838398181452,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P2",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.05694584758,
+            0.432402599495,
+            0.235199472458,
+            0.275452080467
+          ],
+          "top1_confidence": 0.432402599495
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 1.072688339468,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 403,
+          "log_loss": 1.895674107259,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P3",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.253894941896,
+            0.064970459403,
+            0.150217038512,
+            0.530917560189
+          ],
+          "top1_confidence": 0.530917560189
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.557153071563,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 404,
+          "log_loss": 0.899491888731,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P4",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.064869539664,
+            0.088889336509,
+            0.406776294859,
+            0.439464828968
+          ],
+          "top1_confidence": 0.439464828968
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.76738909829,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 405,
+          "log_loss": 1.36953037255,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P5",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.379629576628,
+            0.177533333947,
+            0.254226323182,
+            0.188610766242
+          ],
+          "top1_confidence": 0.379629576628
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.727999277117,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 406,
+          "log_loss": 1.169766544246,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P6",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.038876788607,
+            0.18516459733,
+            0.465519207391,
+            0.310439406672
+          ],
+          "top1_confidence": 0.465519207391
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 0.324410805457,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 407,
+          "log_loss": 0.674271270182,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P7",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.509527593299,
+            0.122081501441,
+            0.207517129119,
+            0.160873776141
+          ],
+          "top1_confidence": 0.509527593299
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.437945364271,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 408,
+          "log_loss": 0.736905158514,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P8",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.049557128592,
+            0.478592794728,
+            0.074211195184,
+            0.397638881495
+          ],
+          "top1_confidence": 0.478592794728
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 0.693217219368,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 409,
+          "log_loss": 1.179145387169,
+          "match_id": 4,
+          "policy": "trajectory_based",
+          "possession_id": "M4-P9",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.307541455198,
+            0.416637306788,
+            0.170260735101,
+            0.105560502913
+          ],
+          "top1_confidence": 0.416637306788
+        },
+        {
+          "actual_receiver": "T1",
+          "brier": 1.044465112973,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 500,
+          "log_loss": 2.013470780644,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P0",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.133524435473,
+            0.118758269982,
+            0.378392193324,
+            0.369325101221
+          ],
+          "top1_confidence": 0.378392193324
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.589448960984,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 501,
+          "log_loss": 1.022003054912,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P1",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.329024908243,
+            0.262875904306,
+            0.048225815832,
+            0.359873371619
+          ],
+          "top1_confidence": 0.359873371619
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.66471212835,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 502,
+          "log_loss": 1.16230478447,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P2",
+          "predicted_receiver": "T3",
+          "probabilities": [
+            0.305536875702,
+            0.076350877158,
+            0.312764494786,
+            0.305347752353
+          ],
+          "top1_confidence": 0.312764494786
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 1.113294467346,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 503,
+          "log_loss": 1.953669149744,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P3",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.041302796286,
+            0.264768019634,
+            0.141753003237,
+            0.552176180843
+          ],
+          "top1_confidence": 0.552176180843
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.127448177553,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 504,
+          "log_loss": 0.358491940629,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P4",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.164338140878,
+            0.05618168143,
+            0.080750920558,
+            0.698729257135
+          ],
+          "top1_confidence": 0.698729257135
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 1.348655899497,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 505,
+          "log_loss": 2.585054733779,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P5",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.173424453827,
+            0.074310016177,
+            0.075391953002,
+            0.676873576994
+          ],
+          "top1_confidence": 0.676873576994
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.916867235441,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 506,
+          "log_loss": 1.601649261449,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P6",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.393436890677,
+            0.056619411092,
+            0.201563812286,
+            0.348379885945
+          ],
+          "top1_confidence": 0.393436890677
+        },
+        {
+          "actual_receiver": "T3",
+          "brier": 0.794524098176,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 0,
+          "event_id": 507,
+          "log_loss": 1.425975115177,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P7",
+          "predicted_receiver": "T1",
+          "probabilities": [
+            0.381645870872,
+            0.178678017685,
+            0.240274054062,
+            0.19940205738
+          ],
+          "top1_confidence": 0.381645870872
+        },
+        {
+          "actual_receiver": "T4",
+          "brier": 0.295113566332,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 508,
+          "log_loss": 0.5804058803,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P8",
+          "predicted_receiver": "T4",
+          "probabilities": [
+            0.081678745686,
+            0.302283815405,
+            0.056366277948,
+            0.559671160961
+          ],
+          "top1_confidence": 0.559671160961
+        },
+        {
+          "actual_receiver": "T2",
+          "brier": 0.469212176389,
+          "candidate_ids": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "correct": 1,
+          "event_id": 509,
+          "log_loss": 0.834620284755,
+          "match_id": 5,
+          "policy": "trajectory_based",
+          "possession_id": "M5-P9",
+          "predicted_receiver": "T2",
+          "probabilities": [
+            0.355113607792,
+            0.434039261471,
+            0.122256392271,
+            0.088590738466
+          ],
+          "top1_confidence": 0.434039261471
+        }
+      ],
+      "summary": {
+        "accuracy": 0.45,
+        "ece_top1": 0.028459757,
+        "mean_brier": 0.675610821,
+        "mean_log_loss": 1.215015298,
+        "mean_top1_confidence": 0.459100526,
+        "n_events": 20,
+        "policy": "trajectory_based",
+        "temperature": 0.5
+      }
+    }
+  },
+  "schema": "sport-pilot-evaluation/v1",
+  "temperature_fits": {
+    "geometry_only": {
+      "development_log_loss": 1.339951943,
+      "policy": "geometry_only",
+      "temperature": 0.5
+    },
+    "nearest_player": {
+      "development_log_loss": 1.38976149,
+      "policy": "nearest_player",
+      "temperature": 12.0
+    },
+    "trajectory_based": {
+      "development_log_loss": 1.168537979,
+      "policy": "trajectory_based",
+      "temperature": 0.5
+    }
+  }
+}
