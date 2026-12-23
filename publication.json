@@ -2,10 +2,10 @@
   "alt": "Graphical abstract. Can local views explain a team’s next pass?. Gate passes: 6 matches / 60 events; match split disjoint with alignment Held-out next-receiver prediction (20 events): nearest_player (T=12.0): log loss 1.3932, accuracy 0.050, Brier. Scope: Release a synchronized field replay showing what each simulated player could see. Use sample data for the prototype. Tracking coordinates do not reveal gaze or establish a player’s mental state.",
   "category": "Joint action",
   "components": {
+    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "46715f0cf2abec2b2a520306c4d5e2e456f4fe5e8d2ad5a3d07cfc25d40db7bb",
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17"
   },
   "heading": "Can local views explain a team’s next pass?",

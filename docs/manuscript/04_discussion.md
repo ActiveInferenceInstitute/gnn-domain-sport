@@ -33,7 +33,7 @@ visibility mask; **no Metrica sample tracking/event files, real player
 trajectories, gaze or mental states were downloaded**. Predictors share masked
 observations and trajectory features improve held-out log loss; alternative
 actions are evaluated only in a deterministic simulator. Real intent and
-action-effect claims remain deferred. See docs/review.md (`docs/review.md`).
+action-effect claims remain out of scope. See docs/review.md (`docs/review.md`).
 
 ## Implications and next tests
 

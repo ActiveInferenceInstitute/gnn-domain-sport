@@ -18,7 +18,7 @@
   ECE .028), nearest 1.3932 (acc .050, ECE .206), geometry 1.4353 (acc .250,
   ECE .089). Action simulator mean retention/progress/expected: model_pass
   .814/-1.80/-3.030; carry .747/2.50/-0.155; delay .858/-1.00/-1.994.
-- **Deferred:** real Metrica tracking/events, player gaze/intent, richer
+- **Out of scope:** real Metrica tracking/events, player gaze/intent, richer
   visibility (cones, occlusion), learned trajectory predictors, real action
   effects outside simulator.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior

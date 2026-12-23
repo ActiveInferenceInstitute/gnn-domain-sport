@@ -14,7 +14,7 @@
     "Synthetic 6-match, 60-event pass snapshot fixture; no Metrica sample tracking/event files or real match data were downloaded.",
     "Visibility mask hides entities beyond 16 units; no field-of-view cone, occlusion or player gaze; synthetic players have no mental states.",
     "Three simple scoring predictors and fixed feature weights; temperature only fit on development matches.",
-    "Alternative actions are evaluated only in a deterministic simulator; real action effects remain deferred."
+    "Alternative actions are evaluated only in a deterministic simulator; real action effects remain out of scope."
   ],
   "pinned_events": {
     "development_matches": 4,
@@ -40,5 +40,5 @@
   },
   "release_boundary": "Local exploratory synthetic pass-event pilot only. No remote writes, publication, merge or deposit. No real-player tracking, gaze or mental-state claim; action effects come from a separately labeled simulator only.",
   "schema": "sport-pilot-protocol/v1",
-  "study": "Deferred Study 29: Team sport and collective anticipation"
+  "study": "GNN Research Study 29: Team sport and collective anticipation"
 }

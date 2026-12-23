@@ -2,7 +2,7 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic pass-event pilot for Deferred Study 29. No remote write or public release occurred.
+Local exploratory synthetic pass-event pilot for GNN Research Study 29. No remote write or public release occurred.
 
 ## Gate checks
 
@@ -27,4 +27,4 @@ Local exploratory synthetic pass-event pilot for Deferred Study 29. No remote wr
 
 ## Interpretation boundary
 
-Synthetic 6-match, 60-event pass snapshot fixture with a separately stored visibility mask; no Metrica sample tracking/event files, real player trajectories, gaze or mental states were downloaded. Predictors share the same masked observations and trajectory features improve held-out next-receiver log loss; alternative passing, carrying and delaying actions are evaluated only in a deterministic simulator. Real intent and action-effect claims remain deferred.
+Synthetic 6-match, 60-event pass snapshot fixture with a separately stored visibility mask; no Metrica sample tracking/event files, real player trajectories, gaze or mental states were downloaded. Predictors share the same masked observations and trajectory features improve held-out next-receiver log loss; alternative passing, carrying and delaying actions are evaluated only in a deterministic simulator. Real intent and action-effect claims remain out of scope.
