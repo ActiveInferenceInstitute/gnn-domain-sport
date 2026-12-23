@@ -1,10 +1,11 @@
 {
   "code_files": {
     "run.sh": "27b741fb58a1a77e64d083d522c6445f1f18cb789c1421fcf2accbcb0292143b",
-    "sport_study/__init__.py": "f83b8199a44a2fd371dc63d831a68896b3e3423e8f8465b7f6e561745a695049",
+    "sport_study/__init__.py": "e624966a180ca166341650eb6b34264a35be6f57eddb36c6ba66acb83d8bb495",
     "sport_study/core.py": "916629e19ee4e83fd850b0ae934077df348556df25145f429dbf8aad6b64d502",
-    "sport_study/study.py": "f8c646dbfd646faecadff7758ee2aa225677b4114b2dde105ab593265c54f4f5",
+    "sport_study/study.py": "5090b619cee3595acfb43cb684768a5ac63182190d44783704e8f5c0cae3424d",
     "tests/test_core.py": "872f95bba06216117a1ed7701d86c80dd4406dd7c33bcce38b751698a959428b",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "c317b0d482c011ed92a4a66ca9527417934899cd93a7c8c2cab002975ce794a1"
   },
   "created_by": "sport_study.study",
@@ -22,12 +23,12 @@
       "sha256": "b76eb9e20f01aed20f973b360ddfb7b133ffc2e9258921d4a5a31b3ff31e2588"
     },
     "protocol.json": {
-      "bytes": 3114,
-      "sha256": "94f875427e4ef44bdd71a75a827c4d704984cd20262d43c55021417f7526e608"
+      "bytes": 3122,
+      "sha256": "4dbb3b94db5cf329bb24c05705fa392bebc8259cc4c27f06e9707b2196f48bae"
     },
     "report.md": {
-      "bytes": 1857,
-      "sha256": "e272497e9e63aaf6ded925d99b879643cb93f97e70df638b072a5a2d7a796401"
+      "bytes": 1865,
+      "sha256": "7effbd5561a2078017560db19041347d692bf4dd50bb5df15424e92234902da8"
     }
   },
   "schema": "sport-manifest/v1"

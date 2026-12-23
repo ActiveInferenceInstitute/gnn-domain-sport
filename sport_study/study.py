@@ -45,7 +45,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "sport-pilot-protocol/v1",
-        "study": "Deferred Study 29: Team sport and collective anticipation",
+        "study": "GNN Research Study 29: Team sport and collective anticipation",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic pass-event pilot only. No remote writes, publication, merge or deposit. No real-player tracking, gaze or mental-state claim; action effects come from a separately labeled simulator only.",
         "pinned_events": {
@@ -80,7 +80,7 @@ def collect_protocol() -> dict[str, Any]:
             "Synthetic 6-match, 60-event pass snapshot fixture; no Metrica sample tracking/event files or real match data were downloaded.",
             "Visibility mask hides entities beyond 16 units; no field-of-view cone, occlusion or player gaze; synthetic players have no mental states.",
             "Three simple scoring predictors and fixed feature weights; temperature only fit on development matches.",
-            "Alternative actions are evaluated only in a deterministic simulator; real action effects remain deferred.",
+            "Alternative actions are evaluated only in a deterministic simulator; real action effects remain out of scope.",
         ],
     }
 
@@ -152,7 +152,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Team sport and collective anticipation pilot",
         "",
-        "Local exploratory synthetic pass-event pilot for Deferred Study 29. No remote write or public release occurred.",
+        "Local exploratory synthetic pass-event pilot for GNN Research Study 29. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",
@@ -189,7 +189,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
             "",
             "## Interpretation boundary",
             "",
-            "Synthetic 6-match, 60-event pass snapshot fixture with a separately stored visibility mask; no Metrica sample tracking/event files, real player trajectories, gaze or mental states were downloaded. Predictors share the same masked observations and trajectory features improve held-out next-receiver log loss; alternative passing, carrying and delaying actions are evaluated only in a deterministic simulator. Real intent and action-effect claims remain deferred.",
+            "Synthetic 6-match, 60-event pass snapshot fixture with a separately stored visibility mask; no Metrica sample tracking/event files, real player trajectories, gaze or mental states were downloaded. Predictors share the same masked observations and trajectory features improve held-out next-receiver log loss; alternative passing, carrying and delaying actions are evaluated only in a deterministic simulator. Real intent and action-effect claims remain out of scope.",
             "",
         ]
     )

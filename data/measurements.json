@@ -9400,7 +9400,7 @@
         "Synthetic 6-match, 60-event pass snapshot fixture; no Metrica sample tracking/event files or real match data were downloaded.",
         "Visibility mask hides entities beyond 16 units; no field-of-view cone, occlusion or player gaze; synthetic players have no mental states.",
         "Three simple scoring predictors and fixed feature weights; temperature only fit on development matches.",
-        "Alternative actions are evaluated only in a deterministic simulator; real action effects remain deferred."
+        "Alternative actions are evaluated only in a deterministic simulator; real action effects remain out of scope."
       ],
       "pinned_events": {
         "development_matches": 4,
@@ -9426,16 +9426,16 @@
       },
       "release_boundary": "Local exploratory synthetic pass-event pilot only. No remote writes, publication, merge or deposit. No real-player tracking, gaze or mental-state claim; action effects come from a separately labeled simulator only.",
       "schema": "sport-pilot-protocol/v1",
-      "study": "Deferred Study 29: Team sport and collective anticipation"
+      "study": "GNN Research Study 29: Team sport and collective anticipation"
     }
   },
   "evidence_files_sha256": {
     "analysis.json": "6ba4b64258dc2aa89918af989150d3fa5fdf280aa55e667e9353770a94235216",
     "evaluation-results.json": "0c4ce41f53c29daa0c402f9205ff10e4dfba1e44faea28a59c159db6ec570642",
     "match-data.json": "b76eb9e20f01aed20f973b360ddfb7b133ffc2e9258921d4a5a31b3ff31e2588",
-    "protocol.json": "94f875427e4ef44bdd71a75a827c4d704984cd20262d43c55021417f7526e608"
+    "protocol.json": "4dbb3b94db5cf329bb24c05705fa392bebc8259cc4c27f06e9707b2196f48bae"
   },
-  "evidence_manifest_sha256": "893e781e075435c49474fb606d31983de8f4cb6cd3543a1d0f38790925a73335",
+  "evidence_manifest_sha256": "edb818755d92110c5a65dbf3eaa665a2cf144ee355a8e45bd13cb2adaf2be3da",
   "study": 29,
   "title": "Team sport and collective anticipation"
 }
