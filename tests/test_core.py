@@ -1,6 +1,7 @@
 import copy
 import math
 import unittest
+from unittest import mock
 
 from sport_study.core import (
     ACTIONS,
@@ -8,6 +9,7 @@ from sport_study.core import (
     EVENTS_PER_MATCH,
     MATCHES,
     POLICIES,
+    POSITION_DECIMALS,
     VISIBILITY_RADIUS,
     alignment_summary,
     evaluate_all,
@@ -43,6 +45,29 @@ class SportCoreTests(unittest.TestCase):
         broken_clock = copy.deepcopy(first[0])
         broken_clock["clock_seconds"] = 0.0
         self.assertFalse(validate_event(broken_clock))
+
+    def test_coordinates_are_pinned_against_libm_last_bit_drift(self):
+        baseline = make_events()
+        original_cos, original_sin = math.cos, math.sin
+
+        def drift(function, value, direction):
+            return math.nextafter(function(value), direction)
+
+        # glibc and macOS libm differ in the last bit of cos/sin; the pinned
+        # coordinates must absorb that drift so replay stays byte-exact.
+        with (
+            mock.patch("math.cos", lambda value: drift(original_cos, value, math.inf)),
+            mock.patch("math.sin", lambda value: drift(original_sin, value, -math.inf)),
+        ):
+            drifted = make_events()
+        self.assertEqual(baseline, drifted)
+        for event in baseline:
+            coordinates = [event["carrier"]]
+            for group in ("visible_teammates", "visible_opponents", "hidden_entities"):
+                coordinates.extend(entity["pos"] for entity in event[group])
+            for x, y in coordinates:
+                self.assertEqual(x, round(x, POSITION_DECIMALS))
+                self.assertEqual(y, round(y, POSITION_DECIMALS))
 
     def test_visibility_mask_invariance(self):
         event = make_events()[0]

@@ -41,7 +41,7 @@ PYTHON=python3.15 sh run.sh evidence
 PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template checkout
 ```
 
-`sh run.sh check` runs the pilot tests plus publication checks. `sh run.sh evidence` verifies the committed evidence manifest and source hashes. The tracked artifacts are `paper/gnn-domain-sport.pdf`, `paper/gnn-domain-sport.html` and `paper/receipt.json`.
+`sh run.sh check` runs the pilot tests plus publication checks. `sh run.sh evidence` verifies the committed evidence manifest and source hashes, and `sh run.sh verify` regenerates the evidence in a temporary directory and requires byte-identical files on any platform (pitch coordinates are pinned to nine decimals before hashing). The tracked artifacts are `paper/gnn-domain-sport.pdf`, `paper/gnn-domain-sport.html` and `paper/receipt.json`.
 
 ## Scope and boundary
 

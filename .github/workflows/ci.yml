@@ -31,5 +31,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Evidence manifest check
         run: PYTHON="$(uv python find '${{ matrix.python-version }}')" sh run.sh evidence
+      - name: Byte-exact evidence replay
+        run: PYTHON="$(uv python find '${{ matrix.python-version }}')" sh run.sh verify
       - name: Unit and publication tests
         run: PYTHON="$(uv python find '${{ matrix.python-version }}')" sh run.sh check

@@ -10,12 +10,24 @@ SEED_BASE = 29000
 MATCHES = 6
 DEV_MATCHES = 4
 EVENTS_PER_MATCH = 10
+POSITION_DECIMALS = 9
 VISIBILITY_RADIUS = 16.0
 LEAD_TIME = 1.5
 TRUE_TEMPERATURE = 0.55
 TEMP_GRID = (0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0)
 POLICIES = ("nearest_player", "geometry_only", "trajectory_based")
 ACTIONS = ("model_pass", "carry", "delay")
+
+
+def pinned_position(x: float, lower: float, upper: float) -> float:
+    """Clamp a pitch coordinate and round it so serialized evidence is platform-independent.
+
+    ``math.cos`` and ``math.sin`` may differ in the last bit across C libraries, so
+    coordinates are pinned to ``POSITION_DECIMALS`` decimals before they are stored,
+    compared or hashed. Downstream computation then sees identical inputs on every
+    platform.
+    """
+    return round(max(lower, min(upper, x)), POSITION_DECIMALS)
 
 
 def distance(a: tuple[float, float], b: tuple[float, float]) -> float:
@@ -40,21 +52,27 @@ def make_events() -> list[dict]:
     events = []
     for match in range(MATCHES):
         for event_index in range(EVENTS_PER_MATCH):
-            carrier = (rng.uniform(25, 75), rng.uniform(15, 45))
+            carrier = (
+                pinned_position(rng.uniform(25, 75), 25.0, 75.0),
+                pinned_position(rng.uniform(15, 45), 15.0, 45.0),
+            )
             mates = []
             for k in range(4):
                 angle = rng.uniform(0, 2 * math.pi)
                 radius = rng.uniform(4, 14)
                 pos = (
-                    max(0.0, min(100.0, carrier[0] + radius * math.cos(angle))),
-                    max(0.0, min(60.0, carrier[1] + radius * math.sin(angle))),
+                    pinned_position(carrier[0] + radius * math.cos(angle), 0.0, 100.0),
+                    pinned_position(carrier[1] + radius * math.sin(angle), 0.0, 60.0),
                 )
                 vel = (rng.uniform(-3, 3), rng.uniform(-3, 3))
                 mates.append({"id": f"T{k + 1}", "pos": pos, "vel": vel})
             hidden_teammate = {
                 "id": "T5",
                 "kind": "teammate",
-                "pos": (carrier[0] + (30.0 if carrier[0] < 50 else -30.0), carrier[1]),
+                "pos": (
+                    pinned_position(carrier[0] + (30.0 if carrier[0] < 50 else -30.0), 0.0, 100.0),
+                    carrier[1],
+                ),
                 "vel": (0.0, 0.0),
             }
             mates.append(hidden_teammate)
@@ -63,14 +81,17 @@ def make_events() -> list[dict]:
                 angle = rng.uniform(0, 2 * math.pi)
                 radius = rng.uniform(3, 24)
                 pos = (
-                    max(0.0, min(100.0, carrier[0] + radius * math.cos(angle))),
-                    max(0.0, min(60.0, carrier[1] + radius * math.sin(angle))),
+                    pinned_position(carrier[0] + radius * math.cos(angle), 0.0, 100.0),
+                    pinned_position(carrier[1] + radius * math.sin(angle), 0.0, 60.0),
                 )
                 opponents.append({"id": f"O{k + 1}", "pos": pos, "vel": (rng.uniform(-2, 2), rng.uniform(-2, 2))})
             hidden_opponent = {
                 "id": "O6",
                 "kind": "opponent",
-                "pos": (carrier[0] + (40.0 if carrier[0] < 50 else -40.0), carrier[1]),
+                "pos": (
+                    pinned_position(carrier[0] + (40.0 if carrier[0] < 50 else -40.0), 0.0, 100.0),
+                    carrier[1],
+                ),
                 "vel": (0.0, 0.0),
             }
             opponents.append(hidden_opponent)
